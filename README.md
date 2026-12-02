@@ -1,6 +1,6 @@
 # AI-Research
 
-Code and summaries accompanying my peer-reviewed research in medical imaging, signal classification and neural network design.
+Code and summaries accompanying my published research in medical imaging, signal classification and neural network design.
 
 This repository is a companion to the papers, not a full reproduction package. The table states what each folder contains. Results quoted in the folder READMEs are the results reported in the corresponding paper; the training data, weights and full training pipelines are not included here.
 
@@ -8,10 +8,10 @@ This repository is a companion to the papers, not a full reproduction package. T
 
 | Folder | Paper | What is in the folder |
 |---|---|---|
-| [`Medical AI Research/ResGLPyramid`](Medical%20AI%20Research/ResGLPyramid) | Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation, *IEEE Access*, 2024 (first author) | PyTorch model definition of the hybrid CNN-transformer network. The softened cross-entropy loss, preprocessing and training code are not included. |
+| [`Medical AI Research/ResGLPyramid`](Medical%20AI%20Research/ResGLPyramid) | Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation, *IEEE Access*, 2024 | PyTorch model definition of the hybrid CNN-transformer network. The softened cross-entropy loss, preprocessing and training code are not included. |
 | [`Medical AI Research/Covid_19 diagnose`](Medical%20AI%20Research/Covid_19%20diagnose) | Computer-aided diagnosis of COVID-19 disease from chest X-ray images integrating deep feature extraction, *Expert Systems*, 2022 | A simplified PyTorch sketch of the deep-feature and feature-selection idea. It is not the pipeline used in the paper and is not currently runnable as committed. |
 | [`Machine-Learning/Healthcare`](Machine-Learning/Healthcare) | Classification of Coronary Artery Diseases using Electrocardiogram Signals, *ICETST 2020* | Method summary and figures. No code. |
-| [`Machine-Learning/Agricultural`](Machine-Learning/Agricultural) | Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features, *ICAI 2021* (first author) | Method summary and figures. No code. |
+| [`Machine-Learning/Agricultural`](Machine-Learning/Agricultural) | Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features, *ICAI 2021* | Method summary and figures. No code. |
 | [`Machine-Learning/Communication`](Machine-Learning/Communication) | Automatic Classification of Modulation Schemes under Blind Scenario, *ICAI 2021* | Method summary and figures. No code. |
 | [`Vision Transformers`](Vision%20Transformers) | none | A `timm` fine-tuning script for CIFAR-10/100 and notes on ViT, DeiT, Swin, Twins and CrossViT. A study exercise, not a benchmark. |
 
