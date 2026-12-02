@@ -74,7 +74,7 @@ Selected features:
   - Fine KNN: 94.7%
   - Weighted KNN: 93.0%
  
-  <p align="center"><img src="images/Classifiers result comparision.png" width="600">
+  <p align="center"><img src="images/Classifiers result comparison.png" width="600">
 
 
 

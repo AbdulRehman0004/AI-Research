@@ -71,7 +71,7 @@ Early and accurate disease detection is crucial for:
 - Validation: 10-fold cross-validation
 - System Requirements: Intel Core i7 @ 2.7 GHz CPU, 8GB RAM
 
-<p align="center"><img src="images/Classifier Comparision.png" width="600">
+<p align="center"><img src="images/Classifier Comparison.png" width="600">
 
 ## 📈 Results
 

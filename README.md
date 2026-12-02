@@ -1,78 +1,40 @@
-# AI-Research
+# AI Research
 
-## 🎯 About This Repository
-Welcome to my AI research repository. Here, I'm open-sourcing implementations from my published research work to support the broader AI/ML community. The repository currently spans medical AI, vision transformers, and applied machine learning projects, featuring state-of-the-art classification algorithms and practical implementations.
+Code and summaries for my published work in medical image analysis, signal classification and hybrid CNN-transformer design, together with a comparison study of vision transformer architectures.
 
-## 📚 Research Projects
+## Contents
 
-### 1. COVID-19 Classification from X-ray Images
-**Published in Expert Systems ([DOI: 10.1111/exsy.12919](https://doi.org/10.1111/exsy.12919))**
-- Deep feature extraction for COVID-19 diagnosis
-- Computer-aided diagnosis system
-- Performance analysis and validation
-- Implementation details and usage guidelines
+| Work | Venue | What is here |
+|---|---|---|
+| [ResGLPyramid: early diagnosis of Alzheimer's disease from 18F-FDG PET](Medical%20AI%20Research/ResGLPyramid) | [IEEE Access, 2024](https://doi.org/10.1109/ACCESS.2024.3418508) | Model definition and paper summary |
+| [Computer-aided diagnosis of COVID-19 from chest X-ray images](Medical%20AI%20Research/Covid_19%20diagnose) | [Expert Systems, 2022](https://doi.org/10.1111/exsy.12919) | Model, data loading, augmentation, training and test scripts |
+| [Vision transformer comparison](Vision%20Transformers) | Study notes | Training script for CIFAR-10 and CIFAR-100, notes on ViT, DeiT, Swin, Twins and CrossViT, accuracy and loss curves |
+| [Cucumber leaf disease classification](Machine-Learning/Agricultural) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445237) | Method summary and result figures |
+| [Automatic modulation classification under a blind scenario](Machine-Learning/Communication) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445234) | Method summary and result figures |
+| [Coronary artery disease classification from ECG signals](Machine-Learning/Healthcare) | [ICETST, 2020](https://doi.org/10.1109/ICETST49965.2020.9080694) | Method summary and result figures |
 
-### 2. Early Alzheimer's Disease Diagnosis
-**Published in IEEE Access ([DOI: 10.1109/ACCESS.2024.3418508](https://doi.org/10.1109/ACCESS.2024.3418508))**
-- 18F-FDG PET image analysis
-- Soften latent representation technique
-- Model architecture and implementation
-- Validation results and comparisons
+## ResGLPyramid
 
-### 3. Vision Transformer Analysis
-- Comprehensive comparison of transformer architectures
-- Technical implementation details
-- Performance benchmarks
+A hybrid CNN-transformer network for classifying mild cognitive impairment and Alzheimer's disease from 18F-FDG PET scans. It combines convolutions with MobileViTv3 blocks and a global-local attention module, and is trained with a softened cross-entropy loss. Results are reported in the paper. The data comes from ADNI, which requires an access request, so it is not included here.
 
-### 4. Applied Machine Learning Research
-- Healthcare signal classification
-- Agricultural disease classification
-- Communication signal modulation classification
-- Real-world datasets and implementation notes
+![ResGLPyramid model overview](Medical%20AI%20Research/ResGLPyramid/Model%20Overview.png)
 
-## 🔬 Research Interest
+## Repository structure
 
-### Medical AI Research
-- Classification
-- Image segmentation
-- Object detection
-- Depth estimation
+```
+Medical AI Research/
+├── ResGLPyramid/         model.py and paper summary
+└── Covid_19 diagnose/    model, dataloader, augmentation, train.py, test.py
+Vision Transformers/      train_test.py, architecture notes, training curves
+Machine-Learning/
+├── Agricultural/         cucumber leaf disease classification
+├── Communication/        modulation classification
+└── Healthcare/           coronary artery disease classification from ECG
+```
 
-### Machine Learning
-- Healthcare
-- Agriculture
-- Communication
+## Citation
 
-### Hardware Integration
-- Practical solutions combining software and hardware
-- Optimization for embedded systems
-- Real-world deployment strategies
-
-## 📁 Repository Structure
-
-- `Medical AI Research/` for medical imaging and diagnosis projects
-- `Vision Transformers/` for transformer model analysis and comparisons
-- `Machine-Learning/` for applied machine learning projects across multiple domains
-
-
-## 🤝 Research Collaboration
-
-I welcome collaboration opportunities in:
-- Medical imaging analysis
-- Computer vision applications
-- Deep learning architecture design
-- Hardware-software integration for practical AI applications
-- Performance optimization
-
-## 📫 Contact
-
-For research collaboration or questions:
-- Email me at abdulrehmansarwar04@outlook.com
-- Connect on [Linkedin](https://www.linkedin.com/in/abdul-rehman-204ba41ab)
-
-## 📚 Citations
-
-If you use this code in your research, please cite our papers:
+If you use this code, please cite the corresponding paper:
 
 ```bibtex
 @article{aziz2022computer,
@@ -99,4 +61,8 @@ If you use this code in your research, please cite our papers:
 
 ```
 
-Thank you for visiting! Star this repository if you find it useful, and check back regularly for updates!
+Citations for the conference papers are in [Machine-Learning/README.md](Machine-Learning/README.md).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
