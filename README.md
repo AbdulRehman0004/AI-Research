@@ -1,13 +1,13 @@
 # AI Research
 
-Code and summaries for my published work in medical image analysis, signal classification and hybrid CNN-transformer design, together with a comparison study of vision transformer architectures.
+Code and summaries for my published work in image classification, signal classification and hybrid CNN-transformer design, together with a comparison study of vision transformer architectures.
 
 ## Contents
 
 | Work | Venue | What is here |
 |---|---|---|
-| [ResGLPyramid: early diagnosis of Alzheimer's disease from 18F-FDG PET](Medical%20AI%20Research/ResGLPyramid) | [IEEE Access, 2024](https://doi.org/10.1109/ACCESS.2024.3418508) | Model definition and paper summary |
-| [Computer-aided diagnosis of COVID-19 from chest X-ray images](Medical%20AI%20Research/Covid_19%20diagnose) | [Expert Systems, 2022](https://doi.org/10.1111/exsy.12919) | Model, data loading, augmentation, training and test scripts |
+| [ResGLPyramid: hybrid CNN-transformer for PET image classification](Deep-Learning/ResGLPyramid) | [IEEE Access, 2024](https://doi.org/10.1109/ACCESS.2024.3418508) | Model definition and paper summary |
+| [Deep feature extraction for chest X-ray image classification](Deep-Learning/Covid_19%20diagnose) | [Expert Systems, 2022](https://doi.org/10.1111/exsy.12919) | Model, data loading, augmentation, training and test scripts |
 | [Vision transformer comparison](Vision%20Transformers) | Study notes | Training script for CIFAR-10 and CIFAR-100, notes on ViT, DeiT, Swin, Twins and CrossViT, accuracy and loss curves |
 | [Cucumber leaf disease classification](Machine-Learning/Agricultural) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445237) | Method summary and result figures |
 | [Automatic modulation classification under a blind scenario](Machine-Learning/Communication) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445234) | Method summary and result figures |
@@ -15,14 +15,14 @@ Code and summaries for my published work in medical image analysis, signal class
 
 ## ResGLPyramid
 
-A hybrid CNN-transformer network for classifying mild cognitive impairment and Alzheimer's disease from 18F-FDG PET scans. It combines convolutions with MobileViTv3 blocks and a global-local attention module, and is trained with a softened cross-entropy loss. Results are reported in the paper. The data comes from ADNI, which requires an access request, so it is not included here.
+A hybrid CNN-transformer image classifier that combines convolutions with MobileViTv3 blocks and a global-local attention module, and is trained with a softened cross-entropy loss. The paper applies it to 18F-FDG PET scans. Results are reported in the paper. The data comes from ADNI, which requires an access request, so it is not included here.
 
-![ResGLPyramid model overview](Medical%20AI%20Research/ResGLPyramid/Model%20Overview.png)
+![ResGLPyramid model overview](Deep-Learning/ResGLPyramid/Model%20Overview.png)
 
 ## Repository structure
 
 ```
-Medical AI Research/
+Deep-Learning/
 ├── ResGLPyramid/         model.py and paper summary
 └── Covid_19 diagnose/    model, dataloader, augmentation, train.py, test.py
 Vision Transformers/      train_test.py, architecture notes, training curves
