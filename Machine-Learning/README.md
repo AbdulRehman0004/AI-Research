@@ -1,30 +1,14 @@
-# 🤖 Machine Learning Research Repository
+# Applied machine learning
 
-Welcome to my Machine Learning research hub! This repository showcases my research contributions across healthcare, communication, and agricultural sectors, featuring real-world datasets collected through hands-on fieldwork in hospitals and farms.
+Summaries of three conference papers on signal and image classification with classical machine learning. Each folder holds a method summary and the result figures.
 
-## 🌟 Featured Research
+| Work | Venue | Summary |
+|---|---|---|
+| [Coronary artery disease classification from ECG signals](Healthcare) | [ICETST, 2020](https://doi.org/10.1109/ICETST49965.2020.9080694) | Classification of coronary artery diseases from electrocardiogram signals |
+| [Cucumber leaf disease classification](Agricultural) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445237) | Local tri-directional patterns combined with Haralick features |
+| [Automatic modulation classification](Communication) | [ICAI, 2021](https://doi.org/10.1109/ICAI52203.2021.9445234) | Classification of modulation schemes under a blind scenario |
 
-### 🏥 Healthcare
-**[Coronary Artery Disease Classification](./Healthcare)**
-- Novel approach using ECG signal analysis
-- Real patient data collected from hospitals
-- Advanced classification algorithms
-
-### 🌿 Agriculture
-**[Cucumber Leaf Disease Classification](./Agricultural)**
-- Innovative local tri-directional patterns
-- Integration with Haralick features
-- Field-collected dataset from farms
-
-
-### 📡 Communications
-**[Automatic Modulation Classification](./Communication)**
-- Blind scenario analysis
-- Advanced signal processing
-- Novel classification approach
-
-
-## 📚 Publications
+## Citations
 
 ### Classification of Coronary Artery Diseases using Electrocardiogram Signals
 ```bibtex
@@ -67,23 +51,6 @@ Welcome to my Machine Learning research hub! This repository showcases my resear
 
 ```
 
-## 🤝 Collaboration
+## Contact
 
-Interested in collaboration? We welcome:
-- Research partnerships
-- Dataset utilization
-- Implementation feedback
-- Extension proposals
-
-Connect with us:
-- [LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab)
-- Email: abdulrehmansarwar04@outlook.com
-
-
-## 📅 Updates
-
-Watch this space for:
-- New research findings
-- Dataset updates
-- Implementation improvements
-- Collaboration opportunities
+[LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)

@@ -66,3 +66,7 @@ Citations for the conference papers are in [Machine-Learning/README.md](Machine-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
+
+## License
+
+The code is released under the [MIT License](LICENSE). Figures and text taken from the papers remain under the terms of their publishers.
